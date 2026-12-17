@@ -1,8 +1,8 @@
-\# Risky Borrower Signals Using Exploratory Data Analysis (EDA)
+# Risky Borrower Signals Using Exploratory Data Analysis (EDA)
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,7 +14,7 @@ By analyzing these patterns, companies can reduce financial risk while ensuring 
 
 
 
-\## Objective
+## Objective
 
 
 
@@ -26,67 +26,67 @@ These insights can help companies:
 
 
 
-\* Identify high-risk applicants
+* Identify high-risk applicants
 
-\* Reduce loan default rates
+* Reduce loan default rates
 
-\* Improve credit risk assessment
+* Improve credit risk assessment
 
-\* Make better lending decisions
-
-
-
-\## Steps Performed
+* Make better lending decisions
 
 
 
-1\. Loaded the dataset using Python
-
-2\. Performed data cleaning and handled missing values
-
-3\. Conducted Exploratory Data Analysis (EDA)
-
-4\. Analyzed relationships between different variables
-
-5\. Created data visualizations to understand patterns
-
-6\. Identified key factors influencing loan default
-
-7\. Generated insights to support risk assessment
+## Steps Performed
 
 
 
-\## Tools and Technologies
+1. Loaded the dataset using Python
+
+2. Performed data cleaning and handled missing values
+
+3. Conducted Exploratory Data Analysis (EDA)
+
+4. Analyzed relationships between different variables
+
+5. Created data visualizations to understand patterns
+
+6. Identified key factors influencing loan default
+
+7. Generated insights to support risk assessment
 
 
 
-\* Python
-
-\* Pandas
-
-\* NumPy
-
-\* Matplotlib
-
-\* Seaborn
-
-\* Jupyter Notebook
+## Tools and Technologies
 
 
 
-\## Key Insights
+* Python
+
+* Pandas
+
+* NumPy
+
+* Matplotlib
+
+* Seaborn
+
+* Jupyter Notebook
 
 
 
-\* Certain applicant characteristics strongly influence loan repayment behavior.
-
-\* Some variables act as clear indicators of potential loan default.
-
-\* Understanding these factors helps financial institutions make safer lending decisions.
+## Key Insights
 
 
 
-\## Conclusion
+* Certain applicant characteristics strongly influence loan repayment behavior.
+
+* Some variables act as clear indicators of potential loan default.
+
+* Understanding these factors helps financial institutions make safer lending decisions.
+
+
+
+## Conclusion
 
 
 
@@ -94,13 +94,13 @@ This analysis helps identify the driving factors behind loan default. The insigh
 
 
 
-\## Project Files
+## Project Files
 
 
 
-\* `Risky-borrower-signals.ipynb` – Jupyter Notebook containing the full analysis and visualizations.
+* `Risky-borrower-signals.ipynb` – Jupyter Notebook containing the full analysis and visualizations.
 
-\* `README.md` – Project documentation.
+* `README.md` – Project documentation.
 
 
 
