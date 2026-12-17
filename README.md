@@ -98,7 +98,7 @@ This analysis helps identify the driving factors behind loan default. The insigh
 
 
 
-* `Risky-borrower-signals.ipynb` – Jupyter Notebook containing the full analysis and visualizations.
+* [`Risky-borrower-signals.ipynb`](Risky-borrower-signals.ipynb) – Jupyter Notebook containing the full analysis and visualizations.
 
 * `README.md` – Project documentation.
 
